@@ -18,6 +18,7 @@
 - [h-i-t-l](https://github.com/pranjulya/h-i-t-l) — Human-in-the-loop AI Ops workflow: the LLM proposes, deterministic policy plus human approval gate execution, with a full audit trail
 - [traced-deployment-pipeline](https://github.com/pranjulya/traced-deployment-pipeline) — Single-host reference deployment of a bounded agent API with OpenTelemetry traces, Prometheus metrics, Grafana dashboards and alerts
 - [streaming-copilot-ui](https://github.com/pranjulya/streaming-copilot-ui) — Next.js + FastAPI chat copilot with typed NDJSON streaming, persistent history, and AbortController cancellation
+- [03-semantic-cache](https://github.com/pranjulya/03-semantic-cache) — Honest semantic cache for an LLM support assistant: calibrated thresholds, entity guard, LLM judge and write-back gates, evaluated on false hits, staleness and poisoning (FastAPI, Chroma, Ollama)
 
 ---
 
